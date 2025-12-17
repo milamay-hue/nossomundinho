@@ -1,6 +1,5 @@
 // CARTINHA ANIMADA
-const text = "Oi amor… sei que você está aí na França, mas eu precisava te abraçar de algum jeito. Então fiz isso aqui 💕
-Aproveite esse porquê esse site é exclusivo, só pra vc🙃💕";
+const text = "Oi amor… sei que você está aí na França, mas eu precisava te abraçar de algum jeito. Então fiz isso aqui 💕Aproveite esse porquê esse site é exclusivo, só pra vc🙃💕";
 const typingEl = document.getElementById("typing");
 let index = 0;
 
@@ -29,50 +28,48 @@ const memories = [
   {
     img: "assets/images/memoria-04.jpg",
     text: "A época que estávamos escondendo o nosso amor🙃"
-  }
- 
-{
+  },
+  {
     img: "assets/images/memoria-02.jpg",
     text: "O dia que nem eu e nem o Rodrigo lembramos kkk"
-  }
-{
+  },
+  {
     img: "assets/images/memoria-03.jpg",
     text: "Agradeço ao farrula por me juntar com o amor da minha vida!"
-  }
-{
+  },
+  {
     img: "assets/images/memoria-05.jpg",
     text: "Nesse dia eu queria muito pegar na sua mão"
-  }
-{
+  },
+  {
     img: "assets/images/memoria-06.jpg",
     text: "Essa é a minha foto favorita de todos os tempos💕"
-  }
-
-{
+  },
+  {
     img: "assets/images/memoria-07.jpg",
     text: "Esse dia é inesquecível por diversos motivos hehehe"
-  }
-{
+  },
+  {
     img: "assets/images/memoria-08.jpg",
     text: "Ah meu amor, eu não queria que tivesse passado o seu aniversário dessa forma. Tentei fazer o possível para te dar um dia bom."
-  }
-{
+  },
+  {
     img: "assets/images/memoria-09.jpg",
     text: "AHH QUE MULHER MARAVILHOSA🥵"
-  }
-{
+  },
+  {
     img: "assets/images/memoria-10.jpg",
     text: "eu AMO esse vídeo!"
-  }
-{
+  },
+  {
     img: "assets/images/memoria-11.jpg",
     text: "Somos tão lindas juntas meu amor😊"
-  }
-{
+  },
+  {
     img: "assets/images/memoria-12.jpg",
     text: "Esse vídeo tem um ar de casa para mim, vc é a minha casa! (só ta faltando o Lôui"
-  }
-{
+  },
+  {
     img: "assets/images/memoria-13.jpg",
     text: "O dia da nossa primeira compra!A primeira de muitas!!! Como eu amo ser sua meu bem"
   }
