@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosso Mundinho 💕</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<section id="intro" class="section">
+  <div class="card">
+    <h1 id="typing"></h1>
+    <p class="subtext">Mesmo longe, meu coração tá aí com você.</p>
+    <button id="enter">Entrar no nosso mundinho 💕</button>
+  </div>
+</section>
+
+<section id="memories" class="section hidden">
+  <div class="card">
+    <img id="memory-img" src="" alt="Memória nossa">
+    <p id="memory-text"></p>
+    <button id="new-memory">Quero uma memória nossa 💫</button>
+  </div>
+</section>
+
+<section id="countdown" class="section hidden">
+  <div class="card">
+    <h2>Faltam…</h2>
+    <div id="timer"></div>
+    <p class="subtext">pra te abraçar de novo 💖</p>
+  </div>
+</section>
+
+<script src="js/main.js"></script>
+</body>
+</html>
